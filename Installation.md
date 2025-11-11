@@ -1,5 +1,3 @@
-# Installation
-
 AudioSort runs as a desktop app built with Electron. Follow the steps below to get it up and running on your machine.
 
 ## System Requirements
@@ -14,6 +12,8 @@ AudioSort runs as a desktop app built with Electron. Follow the steps below to g
 1. Download the latest `AudioSort Setup` installer from the releases page.
 2. Run it and follow the prompts — you can pick a custom install location if you want.
 3. Once it’s done, launch AudioSort from the Start Menu or the desktop shortcut.
+
+![Installer completion](assets/installer-finish.png)
 
 ## Updating
 

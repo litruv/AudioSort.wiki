@@ -1,5 +1,3 @@
-# AudioSort Docs
-
 Welcome to the AudioSort wiki. This is where you’ll find setup info, workflow notes, and fixes for when things go sideways. It’s all built around the Electron app — your main tool for managing WAV libraries.
 
 ## Highlights
@@ -21,5 +19,7 @@ Welcome to the AudioSort wiki. This is where you’ll find setup info, workflow 
 * [Installation](Installation.md)
 * [Library Workflow](Library-Workflow.md)
 * [FAQ](FAQ.md)
+
+![Main window overview](assets/main-window-overview.png)
 
 Have an idea or found something that could be better? Open an issue or pull request in the main AudioSort repo.
