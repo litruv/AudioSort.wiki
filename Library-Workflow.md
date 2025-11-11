@@ -28,7 +28,7 @@ Here’s how the whole audio management loop works inside AudioSort — from sca
 
 1. Open a file and drop in segments — set start/end times in ms, with optional names and tags.
 2. Each split exports as a new WAV that inherits all metadata and links back to the parent via INFO data.
-3. New segments get scanned automatically and show up right away for tagging.
+3. New segments get scanned automatically, land in the **JUST SPLIT** filter, and are ready for tagging without a rescan.
 
 ![Split editor](assets/split-editor.png)
 

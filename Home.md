@@ -5,6 +5,7 @@ Welcome to the AudioSort wiki. This is where you’ll find setup info, workflow 
 * **WAV-first setup** – automatically scans and detects duplicates using checksums
 * **UCS tag categories** – full support with the built-in catalog
 * **Waveform previews & splitting** – edit and trim sounds right in the app
+* **Just-Split review filter** – instantly highlight freshly exported segments
 * **Smart search** – fuzzy Fuse.js search with advanced metadata filters
 
 ## Quick Start
